@@ -34,7 +34,7 @@ Bu repo, TryHackMe platformundaki çeşitli CTF görevlerinin çözümlerini iç
 
   
 ▶İletişim
-- https://www.linkedin.com/in/fatih-uysal-560429267
+- https://www.linkedin.com/in/fuysaal
 - uysal43fatih@gmail.com
 
 
